@@ -4,7 +4,11 @@ All artwork is served from this repository. The hero embeds a JPEG of the cat in
 
 The display name uses outlined [Jersey 10](https://fonts.google.com/specimen/Jersey+10) lettering. Body text uses system monospace fonts. The main colors are background `#020504`, border `#42784E`, text `#E4F6E7` and phosphor green `#76FF86`.
 
-The ASCII globe uses an orthographic projection of [Natural Earth land polygons](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) centered at 11°N, 110°E. The sweep, cursor and route effects are local SVG animations with a static PNG fallback selected by the README for reduced motion. The terminal readouts in the illustration and banner are decorative. Only the statistics and repository stars use live GitHub data.
+The ASCII globe in `hero.svg` starts over Southeast Asia and completes one turn every 30 seconds. Its six longitude sectors use [Natural Earth land polygons](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) projected onto the visible hemisphere at 10-degree intervals. The SVG interpolates these views and hides the return of each sector on the far side. The satellites, sweep and signal meter are decorative.
+
+The typing animation reveals 27 monospace cells over 486 SVG units. The 11-second cycle includes a pause for reading before the text clears. The angel in `seraph.svg` uses narrow clipped strips of the JPEG for the glitch and fading trails under the wings. Both animations run without JavaScript or external assets.
+
+The README uses `<picture>` to select `hero-still.png` and `seraph.jpg` when visitors prefer reduced motion. Keep both fallbacks in sync when changing the artwork. Only the statistics and repository stars use live GitHub data.
 
 Icons come from [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0) and [Devicon](https://github.com/devicons/devicon/tree/v2.16.0) for Java. Brand marks belong to their respective owners.
 

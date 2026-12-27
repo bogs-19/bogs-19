@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="assets/seraph.jpg" width="100%" alt="A digital angel with outstretched wings on a CRT terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png"><img src="assets/hero.svg" width="100%" alt="Jorge de Guzman — cooking up antithesis of AI"></picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/seraph.jpg">
+    <img src="assets/seraph.svg" width="100%" alt="A digital angel with outstretched wings and a subtle CRT glitch">
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
+    <img src="assets/hero.svg" width="100%" alt="Jorge de Guzman — cooking up antithesis of AI • Rotating ASCII globe">
+  </picture>
 </p>
 
 <p align="center">
