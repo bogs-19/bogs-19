@@ -12,8 +12,8 @@ from xml.etree import ElementTree
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 OWNER = "bogs-19"
 PROJECTS = ("GeoVision", "portofolio-radhit")
-BG, EDGE, DIVIDER = "#080C10", "#48605F", "#24363B"
-INK, MUTED, MINT = "#F0F7F7", "#A5B9BA", "#44F1C0"
+BG, EDGE, DIVIDER = "#020504", "#42784E", "#1D482E"
+INK, MUTED, MINT = "#E4F6E7", "#98BEA4", "#76FF86"
 DAY = timedelta(days=1)
 
 
@@ -118,7 +118,7 @@ def monthly_counts(days, today):
 
 
 def box(x, y, w, h):
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="11" '
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="0" '
             f'fill="{BG}" stroke="{EDGE}" stroke-width="2"/>\n')
 
 
@@ -135,14 +135,20 @@ def dot(x, y, size, color=MINT):
     return f'<circle cx="{x}" cy="{y}" r="{size}" fill="{color}"/>\n'
 
 
+def header(x, width, section, title):
+    return (f'<rect x="{x}" y="3" width="{width}" height="43" fill="#0B2012"/>'
+            + label(x+16, 32, f"[{section}]", 20, MINT)
+            + label(x+86, 32, title, 22, INK, weight=700)
+            + label(x+width-18, 32, "///", 20, EDGE, "end"))
+
+
 def language_chart(totals):
-    colors = ["#FF976E", "#B596FF", "#5BACFF", "#F17CB5", "#48E2B2"]
+    colors = ["#76FF86", "#C0B7FF", "#F8BF85", "#98D8F3", "#F2AFCB"]
     top = Counter(totals).most_common(5)
     total = sum(totals.values())
     svg = [box(1, 1, 487, 376), box(512, 1, 487, 376),
-           label(25, 42, "Language radar", 24, MINT, weight=700),
-           label(536, 42, "Top languages", 24, MINT, weight=700),
-           line("M2 61H487M513 61H998")]
+           header(3, 483, "01", "LANGUAGE RADAR"),
+           header(514, 483, "02", "TOP LANGUAGES")]
     if not total:
         return "".join(svg) + label(24, 200, "No language data")
 
@@ -156,6 +162,11 @@ def language_chart(totals):
         return (f'<polygon points="{coords}" stroke="{stroke}" stroke-width="{width}" '
                 f'fill="{fill}" fill-opacity=".24"/>\n')
 
+    for angle in range(0, 360, 4):
+        theta = math.radians(angle)
+        x = round(244 + 111 * math.sin(theta))
+        y = round(212 - 111 * math.cos(theta))
+        svg.append(dot(x, y, 1.5 if angle % 20 else 2.5, EDGE))
     for r in range(22, 111, 22):
         svg.append(polygon([vertex(i, r) for i in range(5)], DIVIDER))
     vertices = []
@@ -176,8 +187,9 @@ def language_chart(totals):
         svg.append(dot(543, y-7, 6, colors[i]))
         svg.append(label(561, y, name[:23], 21))
         svg.append(label(970, y, f"{n / total:.1%}", 21, MINT, "end"))
-        svg.append(line(f"M538 {y+15}h433", DIVIDER, 6))
-        svg.append(line(f"M538 {y+15}h{433*n/total:.2f}", colors[i], 6))
+        for width, color in ((433, DIVIDER), (433 * n / total, colors[i])):
+            svg.append(f'<path d="M538 {y+15}h{width:.2f}" stroke="{color}" '
+                       'stroke-width="10" stroke-dasharray="7 2"/>')
     svg.append(label(244, 359, "Relative size · square root", 17, MUTED, "middle"))
     svg.append(label(537, 359, "Share of public code by bytes", 17, MUTED))
     return "".join(svg)
@@ -197,7 +209,7 @@ def render(counts, days, today, languages=None):
         x = 28 + 248 * i
         if i:
             svg.append(line(f"M{x-26} 415v74"))
-        svg.append(label(x, 438, name, 22))
+        svg.append(label(x, 438, name.upper(), 21, MUTED))
         svg.append(label(x, 485, number, 41, MINT, weight=700))
 
     svg += [line("M2 510H998"), label(27, 548, f"{sum(values)} contributions", 23, INK),
@@ -209,10 +221,15 @@ def render(counts, days, today, languages=None):
     curve = " ".join(f"{x},{y}" for x, y in points)
     svg.append(f'<path d="M47 649L{curve}V649Z" fill="{MINT}" fill-opacity=".10"/>\n')
     svg.append(line(f"M{curve}", MINT, 2.5))
+    for x, y in points:
+        svg.append(line(f"M{x} {y+5}V649", EDGE, 1.2))
     for i, (x, y) in enumerate(points):
         svg.append(dot(x, y, 4.5))
         svg.append(label(x, y-12, values[i], 17, INK, "middle"))
         svg.append(label(x, 681, months[i].strftime("%b"), 18, MUTED, "middle"))
+    svg.append('<defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse">'
+               '<path d="M0 3.5H4" stroke="#000" opacity=".2"/></pattern></defs>'
+               '<rect width="1000" height="700" fill="url(#crt)"/>')
     return "".join(svg) + "</svg>\n"
 
 

@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 62" width="1000" height="62" role="img" aria-label="Contact Jorge">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 53" width="1000" height="53" role="img" aria-label="Contact Jorge">
 <title>Contact Jorge</title>
-<rect x="1" y="1" width="998" height="60" rx="12" fill="#080C10" stroke="#48605F" stroke-width="2"/><text x="27" y="39" fill="#44F1C0" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="25" font-weight="700" text-anchor="start">$</text>
-<text x="60" y="39" fill="#F0F7F7" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="start">cat contacts.conf</text>
-<text x="970" y="39" fill="#A5B9BA" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="400" text-anchor="end">@bogs-19</text>
-
+<rect x="0" y="0" width="1000" height="53" rx="0" fill="#020504" stroke="#070B14" stroke-width="0"/><rect x="1" y="1" width="86" height="51" rx="0" fill="#76FF86" stroke="#070B14" stroke-width="0"/><text x="44" y="34" fill="#020504" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="25" font-weight="700" text-anchor="middle">05</text>
+<text x="109" y="35" fill="#76FF86" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="24" font-weight="400" text-anchor="start">~$</text>
+<text x="158" y="35" fill="#E4F6E7" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="25" font-weight="700" text-anchor="start">cat contacts.conf</text>
+<path d="M90 1H999V52H90" fill="none" stroke="#42784E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M948 21l-6 12M955 21l-6 12M962 21l-6 12M969 21l-6 12M976 21l-6 12M983 21l-6 12" fill="none" stroke="#42784E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><text x="915" y="33" fill="#98BEA4" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">@bogs-19</text>
+<defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#000" opacity=".25"/></pattern></defs><rect x="0" y="0" width="1000" height="53" rx="0" fill="url(#crt)" stroke="#070B14" stroke-width="0"/>
 </svg>

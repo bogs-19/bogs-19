@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Jorge de Guzman — i wat build antitesis of AI">
+  <img src="assets/seraph.jpg" width="100%" alt="A digital angel with outstretched wings on a CRT terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png"><img src="assets/hero.svg" width="100%" alt="Jorge de Guzman — cooking up antithesis of AI"></picture>
 </p>
 
 <p align="center">

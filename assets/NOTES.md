@@ -1,8 +1,10 @@
 # Terminal profile
 
-All artwork is served from this repository. The hero embeds a JPEG of the cat inside the SVG, so it can load without an external image host. The cat and the closing illustration are generated adaptations of the supplied references.
+All artwork is served from this repository. The hero embeds a JPEG of the cat inside the SVG, so it can load without an external image host. The cat, winged figure and closing illustration are generated adaptations of the supplied references.
 
-The display name uses outlined [Jersey 10](https://fonts.google.com/specimen/Jersey+10) lettering. Body text uses system monospace fonts. The main colors are background `#080C10`, border `#48605F`, text `#F0F7F7` and mint `#44F1C0`.
+The display name uses outlined [Jersey 10](https://fonts.google.com/specimen/Jersey+10) lettering. Body text uses system monospace fonts. The main colors are background `#020504`, border `#42784E`, text `#E4F6E7` and phosphor green `#76FF86`.
+
+The ASCII globe uses an orthographic projection of [Natural Earth land polygons](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) centered at 11°N, 110°E. The sweep, cursor and route effects are local SVG animations with a static PNG fallback selected by the README for reduced motion. The terminal readouts in the illustration and banner are decorative. Only the statistics and repository stars use live GitHub data.
 
 Icons come from [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0) and [Devicon](https://github.com/devicons/devicon/tree/v2.16.0) for Java. Brand marks belong to their respective owners.
 

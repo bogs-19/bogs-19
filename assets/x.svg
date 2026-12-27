@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 64" width="196" height="64" role="img" aria-label="X">
 <title>X</title>
-<rect x="2" y="2" width="190" height="60" rx="7" fill="#0A2926" stroke="#278E79" stroke-width="1.6"/><g transform="translate(72.0 18) scale(1.1666666666666667)"><path fill="#44F1C0" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g>
-<text x="111.0" y="39" fill="#F0F7F7" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">X</text>
-
+<rect x="1" y="1" width="194" height="62" rx="0" fill="#020504" stroke="#42784E" stroke-width="2"/><path d="M1 17V1H17M179 1h16v16M1 47v16h16M179 63h16v-16" fill="none" stroke="#76FF86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(72.0 18) scale(1.1666666666666667)"><path fill="#76FF86" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g>
+<text x="111.0" y="39" fill="#E4F6E7" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">X</text>
+<defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#000" opacity=".25"/></pattern></defs><rect x="0" y="0" width="196" height="64" rx="0" fill="url(#crt)" stroke="#070B14" stroke-width="0"/>
 </svg>
