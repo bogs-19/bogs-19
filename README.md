@@ -10,7 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bogs-19?tab=overview"><img src="assets/stats.svg" width="100%" alt="Language distribution, commit count, pull requests, issues, contribution streak and activity over the last 12 months"></a>
+  <a href="https://github.com/bogs-19?tab=overview"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stats-still.svg">
+    <img src="assets/stats.svg" width="100%" alt="Language distribution, commit count, pull requests, issues, contribution streak and activity over the last 12 months">
+  </picture></a>
 </p>
 
 <p align="center">

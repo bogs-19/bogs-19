@@ -8,9 +8,11 @@ The ASCII globe in `hero.svg` starts over Southeast Asia and completes one turn 
 
 The typing animation reveals 27 monospace cells over 486 SVG units. The 11-second cycle includes a pause for reading before the text clears. The angel in `seraph.svg` uses narrow clipped strips of the JPEG for the glitch and fading trails under the wings. Both animations run without JavaScript or external assets.
 
-The README uses `<picture>` to select `hero-still.png` and `seraph.jpg` when visitors prefer reduced motion. Keep both fallbacks in sync when changing the artwork. Only the statistics and repository stars use live GitHub data.
+The README uses `<picture>` to select `hero-still.png`, `seraph.jpg` and `stats-still.svg` when visitors prefer reduced motion. Keep the hero and angel fallbacks in sync when changing the artwork. Only the statistics and repository stars use live GitHub data.
 
 Icons come from [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0) and [Devicon](https://github.com/devicons/devicon/tree/v2.16.0) for Java. Brand marks belong to their respective owners.
+
+The radar scans clockwise once every four seconds. Its echoes follow the five axis angles. Every twelve seconds the language bars load in sequence and the contribution trace draws from left to right. The loading meter tracks the twelve months, independently of their contribution counts. The animation runs locally in SVG and does not request data from the browser.
 
 ## Data
 
@@ -18,7 +20,7 @@ Run `python3 scripts/update_profile.py` from the repository root with an authent
 
 Commits are the sum of GitHub's annual commit contributions since account creation. Pull requests and issues are authored totals visible to the token. A streak counts consecutive active days on the GitHub calendar and allows the current UTC day to finish. The chart counts all contribution types for the latest 12 calendar months, including the current month to date.
 
-The two project descriptions and technology labels are curated. The updater replaces only the number in each project's `<text id="stars">` and rebuilds `stats.svg`. When changing projects, keep the README, filenames, script's PROJECTS tuple and workflow staging list in sync.
+The two project descriptions and technology labels are curated. The updater replaces only the number in each project's `<text id="stars">` and rebuilds `stats.svg` and `stats-still.svg` from the same snapshot. When changing projects, keep the README, filenames, script's PROJECTS tuple and workflow staging list in sync.
 
 The language panel counts bytes reported by GitHub for public, non-fork repositories owned by the account. Percentages are relative to all languages, including those outside the five shown. Each radar radius is the square root of its byte count divided by the leading language’s byte count, with the ratio taken before the square root.
 

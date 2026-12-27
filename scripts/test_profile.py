@@ -40,3 +40,28 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("A&amp;B", svg)
         self.assertIn("50.0%", svg)
         self.assertNotIn(">F<", svg)
+
+    def test_radar_sweep_and_language_animations(self):
+        svg = render((34, 2, 1), {}, date(2026, 3, 1), {"C": 10, "Java": 5})
+        root = ElementTree.fromstring(svg)
+        sweep = root.find(".//{*}animateTransform")
+        self.assertEqual((sweep.get("type"), sweep.get("to")), ("rotate", "360"))
+        self.assertEqual(len(root.findall('.//{*}animate[@attributeName="r"]')), 2)
+        for animation in root.findall(".//{*}animate"):
+            times = list(map(float, animation.get("keyTimes").split(";")))
+            self.assertEqual(times, sorted(set(times)))
+            self.assertEqual((times[0], times[-1]), (0, 1))
+            self.assertEqual(len(times), len(animation.get("values").split(";")))
+
+    def test_final_bar_width_and_reduced_motion(self):
+        args = ((34, 2, 1), {date(2026, 2, 5): 7}, date(2026, 3, 1), {"C": 3, "JS": 1})
+        moving = ElementTree.fromstring(render(*args))
+        still = ElementTree.fromstring(render(*args, animated=False))
+        self.assertIsNone(still.find(".//{*}animate"))
+        self.assertIsNone(still.find(".//{*}animateTransform"))
+        for i, expected in enumerate([324.75, 108.25]):
+            changes = moving.find(f'.//{{*}}clipPath[@id="bar-{i}"]//{{*}}animate')
+            self.assertEqual(float(changes.get("values").split(";")[-1]), expected)
+        def readings(root):
+            return [t.text for t in root.findall(".//{*}text") if t.text != "LOADING"]
+        self.assertEqual(readings(moving), readings(still))
