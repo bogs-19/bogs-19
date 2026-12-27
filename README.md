@@ -1,43 +1,33 @@
-## Jorge de guzman, (Gracias Amigo!)👋
+<p align="center">
+  <a href="https://bogs-19.github.io/portofolio-radhit/"><img src="assets/hero.svg" width="100%" alt="Bagus Radhit Pratama (@bogs-19) • Software engineer and Informatics student. I build web apps and train AI models to read satellite images and map how land is used."></a>
+</p>
 
-![say my name](img/1.png)
-<!--
-**bogs-19/bogs-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/bogs-19?tab=overview"><img src="assets/stats.svg" width="100%" alt="GitHub activity. Total commits, pull requests, issues, current contribution streak and monthly contributions."></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="Featured projects">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/bogs-19/GeoVision"><img src="assets/GeoVision.svg" width="49%" alt="GeoVision — Compare satellite image classifiers with Python, React and TensorFlow.js"></a>
+  <a href="https://github.com/bogs-19/film-explorer-web"><img src="assets/film-explorer-web.svg" width="49%" alt="film-explorer-web — Search for movies with JavaScript, Bootstrap and jQuery"></a>
+</p>
 
-- 😄 Pronouns: **Erhmantraut**
-- ⚡ Fun fact: ***from algorithms to adventures.***
+<p align="center">
+  <a href="https://github.com/bogs-19/fashion-store"><img src="assets/fashion-store.svg" width="49%" alt="fashion-store — Responsive fashion storefront with HTML, CSS and JavaScript"></a>
+  <a href="https://bogs-19.github.io/portofolio-radhit/"><img src="assets/portfolio.svg" width="49%" alt="Visit my portfolio"></a>
+</p>
 
-##### 💻 Tech Stack:
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,c,py)](https://skillicons.dev)
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Tech stack — JavaScript, TypeScript, Python, Java, C, C++, HTML, CSS, React, Tailwind CSS, Node.js, Docker, Supabase, Oracle Database, TensorFlow and Git">
+</p>
 
-##### Interest in:
-<img src="https://img.shields.io/badge/Bitcoin-000000?style=for-the-badge&logo=bitcoin&logoColor=white" />
-<img src="https://img.shields.io/badge/Blockchain.com-121D33?logo=blockchaindotcom&logoColor=fff&style=for-the-badge" />
-<img src="https://img.shields.io/badge/FIFA-B7312F?style=for-the-badge&logo=fifa&logoColor=white" />
+<p align="center">
+  <img src="assets/connect.svg" width="100%" alt="Gracias, amigo! Let's connect">
+</p>
 
-##### Connect with me:
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/radhitama_19) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bagus-radhit-pratama-501382348) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=WhatsApp&logoColor=white)](https://wa.me/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/radhitmbarep19) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-<p align="left">ma name is ma name is chicky2 guzman</p>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogs-19/bogs-19/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogs-19/bogs-19/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/bogs-19/bogs-19/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+<p align="center">
+  <a href="https://github.com/bogs-19"><img src="assets/github.svg" width="19%" alt="GitHub"></a><a href="https://www.linkedin.com/in/bagus-radhit-pratama-501382348/"><img src="assets/linkedin.svg" width="19%" alt="LinkedIn"></a><a href="https://www.instagram.com/radhitama_19/"><img src="assets/instagram.svg" width="19%" alt="Instagram"></a><a href="https://wa.me/6282221558476"><img src="assets/whatsapp.svg" width="19%" alt="WhatsApp"></a><a href="https://x.com/radhitmbarep19"><img src="assets/x.svg" width="19%" alt="X"></a>
+</p>
