@@ -1,10 +1,10 @@
-# Profile artwork
+# Terminal profile
 
-The README uses local SVG files. The project links live in the README so that the entire cards are clickable on GitHub.
+All artwork is served from this repository. The hero embeds a JPEG of the cat inside the SVG, so it can load without an external image host. The cat and the closing illustration are generated adaptations of the supplied references.
 
-The palette matches the reference visually. Ink `#070B14`, paper `#F6EFDF`, white `#FFFCF4`, yellow `#FFDC19`, blue `#378BFF`, green `#12D982`, red `#FF4545`.
+The display name uses outlined [Jersey 10](https://fonts.google.com/specimen/Jersey+10) lettering. Body text uses system monospace fonts. The main colors are background `#080C10`, border `#48605F`, text `#F0F7F7` and mint `#44F1C0`.
 
-The outlined lettering uses Anton, Archivo Black and Space Grotesk from Google Fonts. Icons come from [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0) and [Devicon](https://github.com/devicons/devicon/tree/v2.16.0) for Java. Brand marks belong to their respective owners.
+Icons come from [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0) and [Devicon](https://github.com/devicons/devicon/tree/v2.16.0) for Java. Brand marks belong to their respective owners.
 
 ## Data
 
@@ -12,7 +12,9 @@ Run `python3 scripts/update_profile.py` from the repository root with an authent
 
 Commits are the sum of GitHub's annual commit contributions since account creation. Pull requests and issues are authored totals visible to the token. A streak counts consecutive active days on the GitHub calendar and allows the current UTC day to finish. The chart counts all contribution types for the latest 12 calendar months, including the current month to date.
 
-The three project descriptions and technology labels are curated. The updater replaces only the number in each project's `<text id="stars">` and rebuilds `stats.svg`. When changing projects, keep the README, filenames, script's PROJECTS tuple and workflow staging list in sync.
+The two project descriptions and technology labels are curated. The updater replaces only the number in each project's `<text id="stars">` and rebuilds `stats.svg`. When changing projects, keep the README, filenames, script's PROJECTS tuple and workflow staging list in sync.
+
+The language panel counts bytes reported by GitHub for public, non-fork repositories owned by the account. Percentages are relative to all languages, including those outside the five shown. Each radar radius is the square root of its byte count divided by the leading language’s byte count, with the ratio taken before the square root.
 
 ## Devicon license
 

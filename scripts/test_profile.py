@@ -2,7 +2,7 @@ import unittest
 from datetime import date, timedelta
 from xml.etree import ElementTree
 
-from update_profile import monthly_counts, render, streak, update_stars
+from update_profile import language_chart, monthly_counts, render, streak, update_stars
 
 
 class ProfileTests(unittest.TestCase):
@@ -33,3 +33,10 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(update_stars(card, 3), '<text id="stars" x="2">3</text>')
         with self.assertRaises(ValueError):
             update_stars(card + card, 5)
+
+    def test_top_five_use_full_denominator(self):
+        svg = language_chart({"A&B": 5, "B": 1, "C": 1, "D": 1, "E": 1, "F": 1})
+        ElementTree.fromstring(f"<svg>{svg}</svg>")
+        self.assertIn("A&amp;B", svg)
+        self.assertIn("50.0%", svg)
+        self.assertNotIn(">F<", svg)
