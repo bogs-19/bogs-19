@@ -113,28 +113,28 @@
 <circle cx="244" cy="102" r="4.5" fill="#76FF86"/>
 <circle cx="543" cy="91" r="6" fill="#76FF86"/>
 <text x="561" y="98" font-size="21" fill="#E4F6E7" font-weight="400" text-anchor="start">Jupyter Notebook</text>
-<text x="970" y="98" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">36.7%</text>
-<path d="M538 113h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 113h158.99" stroke="#76FF86" stroke-width="10" stroke-dasharray="7 2"/><text x="361" y="184" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="start">HTML</text>
+<text x="970" y="98" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">36.6%</text>
+<path d="M538 113h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 113h158.32" stroke="#76FF86" stroke-width="10" stroke-dasharray="7 2"/><text x="361" y="184" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="start">HTML</text>
 <circle cx="338" cy="181" r="4.5" fill="#76FF86"/>
 <circle cx="543" cy="144" r="6" fill="#C0B7FF"/>
 <text x="561" y="151" font-size="21" fill="#E4F6E7" font-weight="400" text-anchor="start">HTML</text>
-<text x="970" y="151" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">29.8%</text>
-<path d="M538 166h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 166h129.24" stroke="#C0B7FF" stroke-width="10" stroke-dasharray="7 2"/><text x="323" y="325" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="middle">JS</text>
+<text x="970" y="151" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">29.7%</text>
+<path d="M538 166h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 166h128.69" stroke="#C0B7FF" stroke-width="10" stroke-dasharray="7 2"/><text x="323" y="325" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="middle">JS</text>
 <circle cx="292" cy="278" r="4.5" fill="#76FF86"/>
 <circle cx="543" cy="197" r="6" fill="#F8BF85"/>
 <text x="561" y="204" font-size="21" fill="#E4F6E7" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="970" y="204" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">20.2%</text>
-<path d="M538 219h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 219h87.43" stroke="#F8BF85" stroke-width="10" stroke-dasharray="7 2"/><text x="165" y="325" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="middle">CSS</text>
+<text x="970" y="204" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">20.1%</text>
+<path d="M538 219h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 219h87.06" stroke="#F8BF85" stroke-width="10" stroke-dasharray="7 2"/><text x="165" y="325" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="middle">CSS</text>
 <circle cx="216" cy="251" r="4.5" fill="#76FF86"/>
 <circle cx="543" cy="250" r="6" fill="#98D8F3"/>
 <text x="561" y="257" font-size="21" fill="#E4F6E7" font-weight="400" text-anchor="start">CSS</text>
 <text x="970" y="257" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">7.1%</text>
-<path d="M538 272h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 272h30.79" stroke="#98D8F3" stroke-width="10" stroke-dasharray="7 2"/><text x="127" y="184" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="end">TS</text>
+<path d="M538 272h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 272h30.66" stroke="#98D8F3" stroke-width="10" stroke-dasharray="7 2"/><text x="127" y="184" font-size="19" fill="#E4F6E7" font-weight="400" text-anchor="end">TS</text>
 <circle cx="215" cy="203" r="4.5" fill="#76FF86"/>
 <circle cx="543" cy="303" r="6" fill="#F2AFCB"/>
 <text x="561" y="310" font-size="21" fill="#E4F6E7" font-weight="400" text-anchor="start">TypeScript</text>
-<text x="970" y="310" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">2.8%</text>
-<path d="M538 325h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 325h11.96" stroke="#F2AFCB" stroke-width="10" stroke-dasharray="7 2"/><text x="244" y="359" font-size="17" fill="#98BEA4" font-weight="400" text-anchor="middle">Relative size · square root</text>
+<text x="970" y="310" font-size="21" fill="#76FF86" font-weight="400" text-anchor="end">2.7%</text>
+<path d="M538 325h433.00" stroke="#1D482E" stroke-width="10" stroke-dasharray="7 2"/><path d="M538 325h11.91" stroke="#F2AFCB" stroke-width="10" stroke-dasharray="7 2"/><text x="244" y="359" font-size="17" fill="#98BEA4" font-weight="400" text-anchor="middle">Relative size · square root</text>
 <text x="537" y="359" font-size="17" fill="#98BEA4" font-weight="400" text-anchor="start">Share of public code by bytes</text>
 <rect x="1" y="396" width="998" height="303" rx="0" fill="#020504" stroke="#42784E" stroke-width="2"/>
 <text x="28" y="438" font-size="21" fill="#98BEA4" font-weight="400" text-anchor="start">COMMITS</text>
@@ -150,7 +150,7 @@
 <text x="772" y="485" font-size="41" fill="#76FF86" font-weight="700" text-anchor="start">2</text>
 <path d="M2 510H998" stroke="#1D482E" stroke-width="1.5" fill="none"/>
 <text x="27" y="548" font-size="23" fill="#E4F6E7" font-weight="400" text-anchor="start">186 contributions</text>
-<text x="970" y="548" font-size="19" fill="#98BEA4" font-weight="400" text-anchor="end">Last 12 months  /  27 Dec 2026 UTC</text>
+<text x="970" y="548" font-size="19" fill="#98BEA4" font-weight="400" text-anchor="end">Last 12 months  /  28 Dec 2026 UTC</text>
 <path d="M47 587H949" stroke="#1D482E" stroke-width="1" fill="none"/>
 <path d="M47 618H949" stroke="#1D482E" stroke-width="1" fill="none"/>
 <path d="M47 649H949" stroke="#1D482E" stroke-width="1" fill="none"/>
