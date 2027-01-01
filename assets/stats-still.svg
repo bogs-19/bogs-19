@@ -150,58 +150,58 @@
 <text x="772" y="485" font-size="41" fill="#76FF86" font-weight="700" text-anchor="start">1</text>
 <path d="M2 510H998" stroke="#1D482E" stroke-width="1.5" fill="none"/>
 <text x="27" y="548" font-size="23" fill="#E4F6E7" font-weight="400" text-anchor="start">190 contributions</text>
-<text x="970" y="548" font-size="19" fill="#98BEA4" font-weight="400" text-anchor="end">Last 12 months  /  31 Dec 2026 UTC</text>
+<text x="970" y="548" font-size="19" fill="#98BEA4" font-weight="400" text-anchor="end">Last 12 months  /  01 Jan 2027 UTC</text>
 <path d="M47 587H949" stroke="#1D482E" stroke-width="1" fill="none"/>
 <path d="M47 618H949" stroke="#1D482E" stroke-width="1" fill="none"/>
 <path d="M47 649H949" stroke="#1D482E" stroke-width="1" fill="none"/>
-<text x="47" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jan</text>
-<text x="129" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Feb</text>
-<text x="211" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Mar</text>
-<text x="293" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Apr</text>
-<text x="375" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">May</text>
-<text x="457" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jun</text>
-<text x="539" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jul</text>
-<text x="621" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Aug</text>
-<text x="703" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Sep</text>
-<text x="785" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Oct</text>
-<text x="867" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Nov</text>
-<text x="949" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Dec</text>
-<path d="M47 649L47,649 129,649 211,616 293,649 375,633 457,589 539,624 621,649 703,642 785,618 867,649 949,605V649Z" fill="#76FF86" fill-opacity=".10"/>
-<path d="M47,649 129,649 211,616 293,649 375,633 457,589 539,624 621,649 703,642 785,618 867,649 949,605" stroke="#76FF86" stroke-width="2.5" fill="none"/>
+<text x="47" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Feb</text>
+<text x="129" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Mar</text>
+<text x="211" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Apr</text>
+<text x="293" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">May</text>
+<text x="375" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jun</text>
+<text x="457" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jul</text>
+<text x="539" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Aug</text>
+<text x="621" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Sep</text>
+<text x="703" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Oct</text>
+<text x="785" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Nov</text>
+<text x="867" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Dec</text>
+<text x="949" y="681" font-size="18" fill="#98BEA4" font-weight="400" text-anchor="middle">Jan</text>
+<path d="M47 649L47,649 129,616 211,649 293,633 375,589 457,624 539,649 621,642 703,618 785,649 867,605 949,649V649Z" fill="#76FF86" fill-opacity=".10"/>
+<path d="M47,649 129,616 211,649 293,633 375,589 457,624 539,649 621,642 703,618 785,649 867,605 949,649" stroke="#76FF86" stroke-width="2.5" fill="none"/>
 <path d="M47 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M129 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M211 621V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M293 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M375 638V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M457 594V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M539 629V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M621 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M703 647V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M785 623V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M867 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
-<path d="M949 610V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M129 621V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M211 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M293 638V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M375 594V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M457 629V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M539 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M621 647V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M703 623V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M785 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M867 610V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
+<path d="M949 654V649" stroke="#42784E" stroke-width="1.2" fill="none"/>
 <circle cx="47" cy="649" r="4.5" fill="#76FF86"/>
 <text x="47" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
-<circle cx="129" cy="649" r="4.5" fill="#76FF86"/>
-<text x="129" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
-<circle cx="211" cy="616" r="4.5" fill="#76FF86"/>
-<text x="211" y="604" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">29</text>
-<circle cx="293" cy="649" r="4.5" fill="#76FF86"/>
-<text x="293" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
-<circle cx="375" cy="633" r="4.5" fill="#76FF86"/>
-<text x="375" y="621" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">14</text>
-<circle cx="457" cy="589" r="4.5" fill="#76FF86"/>
-<text x="457" y="577" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">53</text>
-<circle cx="539" cy="624" r="4.5" fill="#76FF86"/>
-<text x="539" y="612" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">22</text>
-<circle cx="621" cy="649" r="4.5" fill="#76FF86"/>
-<text x="621" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
-<circle cx="703" cy="642" r="4.5" fill="#76FF86"/>
-<text x="703" y="630" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">6</text>
-<circle cx="785" cy="618" r="4.5" fill="#76FF86"/>
-<text x="785" y="606" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">27</text>
-<circle cx="867" cy="649" r="4.5" fill="#76FF86"/>
-<text x="867" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
-<circle cx="949" cy="605" r="4.5" fill="#76FF86"/>
-<text x="949" y="593" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">39</text>
+<circle cx="129" cy="616" r="4.5" fill="#76FF86"/>
+<text x="129" y="604" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">29</text>
+<circle cx="211" cy="649" r="4.5" fill="#76FF86"/>
+<text x="211" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
+<circle cx="293" cy="633" r="4.5" fill="#76FF86"/>
+<text x="293" y="621" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">14</text>
+<circle cx="375" cy="589" r="4.5" fill="#76FF86"/>
+<text x="375" y="577" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">53</text>
+<circle cx="457" cy="624" r="4.5" fill="#76FF86"/>
+<text x="457" y="612" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">22</text>
+<circle cx="539" cy="649" r="4.5" fill="#76FF86"/>
+<text x="539" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
+<circle cx="621" cy="642" r="4.5" fill="#76FF86"/>
+<text x="621" y="630" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">6</text>
+<circle cx="703" cy="618" r="4.5" fill="#76FF86"/>
+<text x="703" y="606" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">27</text>
+<circle cx="785" cy="649" r="4.5" fill="#76FF86"/>
+<text x="785" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
+<circle cx="867" cy="605" r="4.5" fill="#76FF86"/>
+<text x="867" y="593" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">39</text>
+<circle cx="949" cy="649" r="4.5" fill="#76FF86"/>
+<text x="949" y="637" font-size="17" fill="#E4F6E7" font-weight="400" text-anchor="middle">0</text>
 <defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#000" opacity=".2"/></pattern></defs><rect width="1000" height="700" fill="url(#crt)"/></svg>
